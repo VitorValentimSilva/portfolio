@@ -12,9 +12,8 @@ const gh = (repo: string) => `${contact.github}/${repo}`;
 
 export const projectLinks = {
   agendai: { demo: "https://agendai-glev.vercel.app", code: gh("agendai") },
-  // TODO: preencher quando as demos forem publicadas.
-  estoka: { demo: "", code: gh("estoka") },
-  landing: { demo: "", code: gh("odonto-aurora") },
+  estoka: { demo: "https://estoka-bbzi.onrender.com", code: gh("estoka") },
+  landing: { demo: "https://odonto-aurora.vercel.app", code: gh("odonto-aurora") },
 };
 
 export const stacks = {

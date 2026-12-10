@@ -5,11 +5,11 @@ import type { Content, Lang } from "./types";
 export const contents: Record<Lang, Content> = { pt, en };
 export const getContent = (lang: Lang) => contents[lang];
 
-/** URL pública: variável explícita > URL do deploy da Cloudflare Pages > localhost. */
+/** URL pública: variável explícita > URL do deploy da Cloudflare Pages > endereço padrão do site. */
 export const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ??
   process.env.CF_PAGES_URL ??
-  "http://localhost:3000"
+  "https://portfolio.valentim-cbf.workers.dev"
 ).replace(/\/$/, "");
 
 export const homePath = (c: Content) => c.base || "/";
